@@ -2,7 +2,7 @@
   "name": "history-timeline",
   "version": "1.0.0",
   "private": true,
-  "description": "This project helps visualise the timeline of historical events...",
+  "description": "This project helps visualise the timeline of historical events. It's aim is to provide perception of how far or close one it a certain historical event. Its also useful for educational services.",
   "workspaces": [
     "packages/*",
     "apps/*"
@@ -15,7 +15,9 @@
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build --workspaces --if-present"
   },
   "repository": {
     "type": "git",
