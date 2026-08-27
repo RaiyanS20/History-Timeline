@@ -1,13 +1,13 @@
 {
   "name": "@history-timeline/domain",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "typecheck": "tsc --noEmit",
-    "build": "tsc"
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
   },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "license": "MIT"
 }

@@ -1,13 +1,10 @@
 {
   "name": "@history-timeline/api",
   "version": "1.0.0",
-  "main": "index.js",
-  "scripts": {
-    "typecheck": "tsc --noEmit",
-    "build": "tsc"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@history-timeline/domain": "*"
+  }
 }

@@ -2,34 +2,23 @@
   "name": "history-timeline",
   "version": "1.0.0",
   "private": true,
-  "description": "This project helps visualise the timeline of historical events. It's aim is to provide perception of how far or close one it a certain historical event. Its also useful for educational services.",
+  "description": "A website that visualises historical events on a timeline, so you can see how near or far a given event really is.",
+  "license": "MIT",
+  "type": "module",
   "workspaces": [
     "packages/*",
     "apps/*"
   ],
-  "type": "module",
   "engines": {
     "node": ">=22"
   },
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "tsc --build",
+    "typecheck": "tsc --build",
+    "clean": "tsc --build --clean",
     "lint": "eslint .",
-    "format": "prettier --write .",
-    "typecheck": "npm run typecheck --workspaces --if-present",
-    "build": "npm run build --workspaces --if-present"
+    "format": "prettier --write ."
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/RaiyanS20/History-Timeline.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "bugs": {
-    "url": "https://github.com/RaiyanS20/History-Timeline/issues"
-  },
-  "homepage": "https://github.com/RaiyanS20/History-Timeline#readme",
   "devDependencies": {
     "@eslint/js": "^10.0.1",
     "eslint": "^10.9.1",
